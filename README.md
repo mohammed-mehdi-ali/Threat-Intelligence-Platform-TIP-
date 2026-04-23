@@ -158,5 +158,5 @@ This project is open source and available under the [MIT License](LICENSE).
 ## 👤 Author
 
 **Mohammed Mehdi Ali**  
-Cybersecurity Engineer | Luxembourg  
-[GitHub](https://github.com/mohammed-mehdi-ali) · [LinkedIn](https://www.linkedin.com/in/mohammed-mehdi-ali/)
+Cybersecurity| Luxembourg  
+[GitHub](https://github.com/mohammed-mehdi-ali) · [LinkedIn](https://www.linkedin.com/in/mohammedmehdiali/)
